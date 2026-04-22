@@ -10,7 +10,7 @@ This document maps the demo package artifacts and sample paths so reviewers can 
 
 Location: `demo/assets/sample-input/`
 
-- `input.json` (example structured client record; synthetic)
+- `input_sample.json` (example structured client record; synthetic)
 - `input_UI_screenshot.png` (example input/edit UI image)
 
 ## 2. Sample Output Files

@@ -2,12 +2,36 @@
 
 ## Access Links
 
-| Resource | URL |
-|---|---|
-| Web Application | https://script.google.com/macros/s/AKfycbwuL5YJzq9lFQEmBYNzklSRHsp1_oZMM399n-8XRKxbag5xvKcqy8Ktbg4s23k_op0/exec |
-| Client Data Source (Google Sheets) | https://docs.google.com/spreadsheets/d/1Qe67bbbcIqMIMidGAol3xymoEQ-DjVOqWVcanNjGTkQ/edit?usp=sharing |
-| Generated Output Folder (Google Drive) | https://drive.google.com/drive/folders/1gzc2DAeDGp8eesCaPOXIK7hH0y6ghCtn?usp=sharing |
-| Public Showcase Repository | https://github.com/keindabest/sc-demo-migration-service-showcase |
+<table width="100%">
+  <thead>
+    <tr>
+      <th align="left" width="36%">Resource</th>
+      <th align="left">URL</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Web Application</td>
+      <td><a href="https://script.google.com/macros/s/AKfycbwuL5YJzq9lFQEmBYNzklSRHsp1_oZMM399n-8XRKxbag5xvKcqy8Ktbg4s23k_op0/exec">Open Web Application</a></td>
+    </tr>
+    <tr>
+      <td>Google Form</td>
+      <td><a href="https://forms.gle/Kej3uzeW4hNvCC3A9">Open Google Form</a></td>
+    </tr>
+    <tr>
+      <td>Client Data Source (Google Sheets)</td>
+      <td><a href="https://docs.google.com/spreadsheets/d/1Qe67bbbcIqMIMidGAol3xymoEQ-DjVOqWVcanNjGTkQ/edit?usp=sharing">Open Data Source</a></td>
+    </tr>
+    <tr>
+      <td>Generated Output Folder (Google Drive)</td>
+      <td><a href="https://drive.google.com/drive/folders/1gzc2DAeDGp8eesCaPOXIK7hH0y6ghCtn?usp=sharing">Open Output Folder</a></td>
+    </tr>
+    <tr>
+      <td>Public Showcase Repository</td>
+      <td><a href="https://github.com/keindabest/sc-demo-migration-service-showcase">Open Repository</a></td>
+    </tr>
+  </tbody>
+</table>
 
 ## Quick Try Path
 

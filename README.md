@@ -1,4 +1,4 @@
-# Migration Document Pack Generator: Cut 5 hours of consular form entry to one click
+# Migration Document Pack Generator
 
 Manual preparation of Spain residency permit files is slow and error-prone. This demo reads structured client data, applies role-specific validation, and generates a complete document pack in one run. The result is faster processing with consistent outputs and safer reruns.
 
@@ -17,21 +17,70 @@ Time per case: from about 5 hours to about 1 hour. 50+ packages processed with 0
 
 ## Outcome Snapshot
 
-| Metric | Before | After |
-|---|---|---|
-| Time per application | About 5 hours manual | About 1 hour automated |
-| Paperwork rejection risk | Inconsistent manual entry | Validation-gated generation |
-| Throughput | Sequential bottleneck | Parallel-capable processing |
-| Rerun safety | Overwrite risk | Archived prior run on every rerun |
+<table width="100%">
+  <thead>
+    <tr>
+      <th align="left">Dimension</th>
+      <th align="left">Before</th>
+      <th align="left">After</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Time per application</td>
+      <td>About 5 hours manual</td>
+      <td>About 1 hour automated</td>
+    </tr>
+    <tr>
+      <td>Paperwork rejection risk</td>
+      <td>Inconsistent manual entry</td>
+      <td>Validation-gated generation</td>
+    </tr>
+    <tr>
+      <td>Throughput</td>
+      <td>Sequential bottleneck</td>
+      <td>Parallel-capable processing</td>
+    </tr>
+    <tr>
+      <td>Rerun safety</td>
+      <td>Overwrite risk</td>
+      <td>Archived prior run on every rerun</td>
+    </tr>
+  </tbody>
+</table>
 
 ## Demo Access
 
-| Resource | Link |
-|---|---|
-| Web Application | https://script.google.com/macros/s/AKfycbwuL5YJzq9lFQEmBYNzklSRHsp1_oZMM399n-8XRKxbag5xvKcqy8Ktbg4s23k_op0/exec |
-| Client Data Source (Google Sheets) | https://docs.google.com/spreadsheets/d/1Qe67bbbcIqMIMidGAol3xymoEQ-DjVOqWVcanNjGTkQ/edit?usp=sharing |
-| Generated Output Folder (Google Drive) | https://drive.google.com/drive/folders/1gzc2DAeDGp8eesCaPOXIK7hH0y6ghCtn?usp=sharing |
-| Public Repository | https://github.com/keindabest/sc-demo-migration-service-showcase |
+<table width="100%">
+  <thead>
+    <tr>
+      <th align="left" width="36%">Resource</th>
+      <th align="left">Link</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Web Application</td>
+      <td><a href="https://script.google.com/macros/s/AKfycbwuL5YJzq9lFQEmBYNzklSRHsp1_oZMM399n-8XRKxbag5xvKcqy8Ktbg4s23k_op0/exec">Open Web Application</a></td>
+    </tr>
+    <tr>
+      <td>Google Form</td>
+      <td><a href="https://forms.gle/Kej3uzeW4hNvCC3A9">Open Google Form</a></td>
+    </tr>
+    <tr>
+      <td>Client Data Source (Google Sheets)</td>
+      <td><a href="https://docs.google.com/spreadsheets/d/1Qe67bbbcIqMIMidGAol3xymoEQ-DjVOqWVcanNjGTkQ/edit?usp=sharing">Open Data Source</a></td>
+    </tr>
+    <tr>
+      <td>Generated Output Folder (Google Drive)</td>
+      <td><a href="https://drive.google.com/drive/folders/1gzc2DAeDGp8eesCaPOXIK7hH0y6ghCtn?usp=sharing">Open Output Folder</a></td>
+    </tr>
+    <tr>
+      <td>Public Repository</td>
+      <td><a href="https://github.com/keindabest/sc-demo-migration-service-showcase">Open Repository</a></td>
+    </tr>
+  </tbody>
+</table>
 
 ## Quick How to Try Demo
 
@@ -45,16 +94,16 @@ Time per case: from about 5 hours to about 1 hour. 50+ packages processed with 0
 
 ## Demo Documentation Map
 
-Start here: [OVERVIEW.md](OVERVIEW.md)
+Start here: [OVERVIEW](OVERVIEW.md)
 
 Then continue with:
-- [ARCHITECTURE.md](ARCHITECTURE.md)
-- [DEMO_FLOW.md](DEMO_FLOW.md)
-- [FEATURES.md](FEATURES.md)
-- [USE_CASES.md](USE_CASES.md)
-- [DEPLOYMENT.md](DEPLOYMENT.md)
-- [FILES.md](FILES.md)
-- [SECURITY_AND_DISCLOSURE.md](SECURITY_AND_DISCLOSURE.md)
+- [ARCHITECTURE](ARCHITECTURE.md)
+- [DEMO_FLOW](DEMO_FLOW.md)
+- [FEATURES](FEATURES.md)
+- [USE_CASES](USE_CASES.md)
+- [DEPLOYMENT](DEPLOYMENT.md)
+- [FILES](FILES.md)
+- [SECURITY_AND_DISCLOSURE](SECURITY_AND_DISCLOSURE.md)
 
 ## Disclosure (Short)
 
@@ -62,8 +111,10 @@ This package is a sanitized public demo. It excludes private configuration, sens
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+This project is licensed under the MIT License. See [LICENSE](LICENSE).
 
 ## Author
 
 Daniel Kein
+
+https://www.linkedin.com/in/daniel-kein/
