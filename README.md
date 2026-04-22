@@ -77,7 +77,7 @@ Time per case: from about 5 hours to about 1 hour. 50+ packages processed with 0
     </tr>
     <tr>
       <td>Public Repository</td>
-      <td><a href="https://github.com/keindabest/sc-demo-migration-service-showcase">Open Repository</a></td>
+      <td><a href="https://github.com/keindabest/sc-demo-migration-service-showcase">Open public showcase repository</a></td>
     </tr>
   </tbody>
 </table>
